@@ -43,4 +43,27 @@ It was simple and easy to build as I am learning coding as A beginer , It also  
 
 It was a lot of fun coding it and I hope I can enjoy the Reward with same happiness and satisfaction.
 
+
+MY IDEA
+My Idea is to make a good, proffessional and great personal site of mine and that can also be used by me for using as a Portfolio.
+
+My Struggles and Problems
+My struggle was finding resources for learning the code in order to make the website and my problems are my laptop lagged a lot during coding
+
+TECH STACK
+HTML,CSS AND JS A BIT
+
+The setup INSTRUCTIONS:
+1] Download code in .zip file
+
+2] Extract files 
+
+3] Open in VS code editor and do any changes with your own data and ..........
+
+4] Use it!!
+
+
+AI-Disclosure
+I used AI for only debugging when I did a bunch of logical errors.
+
 Thanks FOR READING MY README.md
